@@ -7,7 +7,7 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 <p align="center">
   <a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>Download the latest version for Windows</b></a><br/>
-  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.13.0</b>
+  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.14.0</b>
 </p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Nizam Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
@@ -28,26 +28,19 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 **Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
-## New in 2.13
+## New in 2.14
 
-**A gallery of notebook templates.** *Templates* opens 17 page layouts in four groups, each card drawing the real shape of its page. They follow what you know from Notion and Word: property tables at the top, callouts, columns, toggles and checklists.
+**Tasks that repeat.** Set a task to repeat daily, weekly or monthly: ticking it off adds the next one, and unticking takes it back. Any open task can also be pushed to *tomorrow* or *in a week* with one button.
 
-<p align="center"><img src="docs/screenshots/template-gallery.jpg" width="820" alt="Template gallery with a search box, group filters and cards that preview each page's layout" /></p>
+**Bills on the calendar.** Bills and subscriptions now appear on their due days, and the current one can be marked paid from there, which logs the expense.
 
-| Group | Templates |
-|---|---|
-| Personal | Daily journal · Weekly plan · Goals · Trip planner · Recipe · Checklist |
-| Work | Meeting notes · One-on-one · Project brief · Status report · Decision record |
-| Study | Lecture notes (Cornell) · Book notes · Exam prep |
-| Documents | Formal letter · Memo · Résumé |
+**A limit per category.** Give any expense category its own monthly limit and watch its bar turn amber as you get close and red when you pass it.
 
-**Pause or archive a habit.** Taking a break from a habit no longer means deleting it. Pause it for a week, two weeks, a month or three months and it returns on its own, or archive it until you bring it back. Its history is kept under *Paused and archived* on the Habits page.
+**Search finds more.** `Ctrl + K` now also finds your tasks, events and job applications, and opens the one you pick.
 
-<p align="center"><img src="docs/screenshots/habits-hold.jpg" width="820" alt="Habits page with the pause menu open: a week, two weeks, a month, three months with their return dates, and Archive" /></p>
+**Notebook with room to grow.** Pages moved to a larger store on your device, so a long notebook no longer competes with the rest of your data. Existing pages move over by themselves.
 
-**Hebrew.** Nizam now comes in English, Arabic and Hebrew. Switch from the globe button at the bottom of the sidebar.
-
-**Ocean Depths** joins the colour palettes (navy, teal, seafoam), and **Nizam Indigo** now pairs with a warm apricot.
+**Effects fixed.** *Bold* now looks different from *Medium*, the preview moves and shows the see-through window, and the Sand theme lets the background art show through.
 
 ## Three languages
 
@@ -65,16 +58,16 @@ The whole app is available in **English**, **Arabic** and **Hebrew**. Arabic and
 | | |
 |---|---|
 | **Home** | Greeting, weather, today's progress, four key numbers (safe to spend, focus, calories, next up), a weekly review and cards you arrange yourself |
-| **Tasks** | Priorities, categories, due dates, grouped by day |
-| **Calendar** | Your events plus Google Calendar / Outlook subscriptions |
+| **Tasks** | Priorities, categories, due dates, repeat, postpone, grouped by day |
+| **Calendar** | Your events, your bills and Google Calendar / Outlook subscriptions |
 | **Habits** | Streaks, a year heatmap, the hours you spend on each habit, pause or archive |
 | **Reminders** | Recurring notifications: daily, every few days or on chosen weekdays |
-| **Expenses** | Monthly budget, categories, trends, bills and subscriptions, export to Excel |
+| **Expenses** | Monthly budget, a limit per category, trends, bills and subscriptions, export to Excel |
 | **Health** | Food diary, personal calorie budget, exercise, weight, water, and daily sleep, mood and energy |
 | **Jobs** | A drag-and-drop board for your applications, with interview reminders |
 | **Notebook** | Pages with a template gallery, tables, callouts, columns, images, files, drawing and sources; free boards; PDF export |
 | **Focus timer** | Any length, automatic breaks, a mini timer while minimised |
-| **Assistant** | `Ctrl + K`: type "add task call the bank tomorrow" and see what will be created first |
+| **Assistant** | `Ctrl + K`: type "add task call the bank tomorrow" and see what will be created first; it also searches your tasks, events, jobs and notes |
 | **Desktop** | Widgets on your desktop, start with Windows, automatic updates |
 
 Everything in detail: **[FEATURES.md](FEATURES.md)**.
@@ -131,6 +124,7 @@ All screenshots use made-up example data.
 
 | Version | Date | Highlights |
 |---|---|---|
+| **2.14.0** | 2026-12-14 | Repeating and postponed tasks, bills on the calendar, a limit per expense category, wider `Ctrl + K` search, more room for the notebook, fixed effects |
 | **2.13.0** | 2026-12-10 | Hebrew (three languages) with a globe language menu, a gallery of 17 notebook templates, pause or archive habits, the Ocean Depths palette |
 | **2.12.0** | 2026-12-07 | Notebook freedom: text colours, sizes and alignment, tables, callouts, toggles and columns, and a free board page with sticky notes, images, pen and arrows |
 | **2.11.0** | 2026-12-06 | Weekly review, bills and subscriptions, daily sleep / mood / energy check-in, notebook templates, a flatter logo and a themed update message |

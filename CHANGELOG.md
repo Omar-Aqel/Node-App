@@ -2,6 +2,17 @@
 
 Release notes for Nizam. The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
+### v2.14.0 — 2026-12-14
+
+- **Repeating tasks:** daily, weekly or monthly. Ticking one adds the next and unticking takes it back, in the app and in the desktop widget. A late task jumps to its next coming date instead of piling up missed ones.
+- **Postpone:** open tasks have a button for *Tomorrow* or *In a week*, with Undo.
+- **Bills on the calendar:** bills show on their due days; the current or overdue one can be marked paid there. Hidden when the Expenses page is hidden.
+- **Category limits:** an optional monthly limit per expense category, shown in the breakdown (amber from 85%, red over the limit). Included in export, import and sample data.
+- **Search:** `Ctrl + K` also finds tasks, your own events and job applications, and opens the item.
+- **Notebook storage:** pages moved from `localStorage` to IndexedDB, so they no longer share its few megabytes with everything else. They move over on first launch, and backups keep the same format. An older version of the app does not show pages that have moved; they reappear in this one.
+- **Effects:** background strength now changes the colour itself (Bold differs from Medium), the playground animates and previews the see-through window, and the Sand theme lets the art show through.
+- **Tests:** Playwright covers the new features, moving the notebook, export and import, and restoring a backup.
+
 ### v2.13.0 — 2026-12-10
 
 - **Hebrew:** Nizam is now in English, Arabic and Hebrew. Hebrew is laid out right to left like Arabic and covers the whole interface, notifications, the right-click menu, notebook templates and the *Did you know?* facts. Hebrew text uses Heebo next to every font choice. Sample data and the assistant's commands stay in English or Arabic.

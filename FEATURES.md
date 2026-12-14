@@ -2,7 +2,7 @@
 
 <h1 align="center">Nizam — all features · كل الميزات</h1>
 
-<p align="center">Version 2.13.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
+<p align="center">Version 2.14.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
 
@@ -36,6 +36,8 @@
 ### Tasks
 
 - Add, edit and delete with **undo**; priority, category, due date and description.
+- **Repeat** (2.14) daily, weekly or monthly: ticking a task off adds the next one.
+- **Postpone** (2.14) to tomorrow or in a week, with Undo.
 - Filters and search; tasks are **grouped by day** with a done / total count; older days fold away.
 - "All done" state when the list is empty.
 
@@ -44,6 +46,7 @@
 ### Calendar
 
 - Month grid with a per-day agenda; time, location and notes per event.
+- **Bills on their due days** (2.14), with *Mark paid* for the current one.
 - **Google Calendar / Outlook subscriptions** through a private iCal link (desktop app): recurring events, time zones and exceptions handled, shown read-only in their own colour.
 
 <img src="docs/screenshots/calendar.jpg" width="640" alt="Calendar month view with today's events" />
@@ -74,6 +77,7 @@
 - **Bills & subscriptions:** weekly, monthly or yearly bills with what is due or overdue, the monthly cost and what is left to pay this month. *Mark paid* ticks the due date and logs the expense.
 
 - Monthly budget, spending by category, browse months, trend chart, daily average and month-end projection, comparison with last month.
+- **A limit per category** (2.14): optional; its bar turns amber near the limit and red over it.
 - **CSV export** that opens correctly in Excel (UTF-8).
 
 <img src="docs/screenshots/expenses.jpg" width="640" alt="Expenses page" />
@@ -119,6 +123,7 @@
 ### Assistant (Ctrl + K)
 
 - Type a sentence in Arabic or English (the assistant reads these two languages, also when the app is in Hebrew) — "صرفت 25 شيكل على قهوة", "add task call the bank tomorrow" — and see exactly what will be created before pressing Enter.
+- **Search** (2.14) across notebook pages, tasks, your events and job applications; Enter opens the item.
 - Also opens pages and settings, switches language or theme, exports data. Rule-based and on-device; voice input in Chrome / Edge.
 
 ### Navigation and layout
@@ -157,6 +162,7 @@
 ### Your data
 
 - **Everything stays on your device.** No account, no server, no tracking.
+- Notebook pages, images and files are kept in IndexedDB (2.14), apart from the small store used by the rest of the data.
 - **Automatic backups** (15 s after launch, then every 20 minutes when something changed) and a backup before every import, reset or restore. Restore any of them from Settings → Data & backups.
 - **JSON export / import** to move between devices; notebook images and files included.
 - Unreadable data is set aside, never thrown away; storage problems show a warning.
@@ -194,11 +200,14 @@
 ### المهام
 
 - إضافة وتعديل وحذف مع **تراجع**، أولوية وتصنيف وتاريخ استحقاق ووصف.
+- **تكرار المهمة** (2.14) يوميًا أو أسبوعيًا أو شهريًا، وإنجازها يضيف التالية.
+- **تأجيلها** (2.14) إلى الغد أو بعد أسبوع، مع تراجع.
 - بحث وفلاتر، والمهام **مجمّعة حسب اليوم** مع عدد المنجز من الكل.
 
 ### التقويم
 
 - شبكة شهرية مع مواعيد كل يوم، الوقت والمكان والملاحظات.
+- **الفواتير تظهر في يوم استحقاقها** (2.14)، مع زر «تم الدفع» للاستحقاق الحالي.
 - **ربط تقويم Google أو Outlook** برابط iCal خاص (تطبيق سطح المكتب)، مع المواعيد المتكررة والمناطق الزمنية.
 
 ### العادات
@@ -221,6 +230,7 @@
 
 - ميزانية شهرية، الصرف حسب التصنيف، التنقل بين الأشهر، رسم الاتجاه، المعدل اليومي وتوقع نهاية الشهر، والمقارنة مع الشهر السابق.
 - **تصدير CSV** يفتح بشكل صحيح في Excel.
+- **حد لكل تصنيف** (2.14) اختياري، يتحول شريطه للأصفر قرب الحد وللأحمر عند تجاوزه.
 
 ### الصحة
 
@@ -250,6 +260,7 @@
 ### المساعد (Ctrl + K)
 
 - اكتب جملة بالعربي أو الإنجليزي، مثل «صرفت 25 شيكل على قهوة»، وترى بالضبط ما سيُضاف قبل الضغط على Enter. يعمل على جهازك بدون ذكاء اصطناعي سحابي.
+- **البحث** (2.14) في صفحات الدفتر والمهام والمواعيد وطلبات التوظيف، وEnter يفتح العنصر.
 
 ### القائمة والتنقل
 
@@ -276,6 +287,7 @@
 ### بياناتك
 
 - **كل شيء على جهازك فقط.** بدون حساب وبدون خادم.
+- صفحات الدفتر وصوره وملفاته محفوظة في IndexedDB (2.14)، منفصلة عن المساحة الصغيرة التي تستخدمها بقية البيانات.
 - **نسخ احتياطية تلقائية** ونسخة قبل كل استيراد أو استعادة، والاستعادة من الإعدادات.
 - تصدير واستيراد ملف JSON للنقل بين الأجهزة، والصور والملفات معه.
 - الميزات الوحيدة التي تتصل بالإنترنت اختيارية: الطقس (للمدينة التي تختارها) وربط التقويم.
