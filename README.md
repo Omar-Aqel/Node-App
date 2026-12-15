@@ -6,7 +6,7 @@
 English, Arabic and Hebrew · works offline · no account, no server · your data never leaves your computer</p>
 
 <p align="center">
-  <a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>Download the latest version for Windows</b></a><br/>
+  <a href="https://github.com/Omar-Aqel/Node-App/releases/latest"><b>Download the latest version for Windows</b></a><br/>
   <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.14.0</b>
 </p>
 
@@ -20,7 +20,7 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 ## Install
 
-1. Open the **[latest release](https://github.com/Omar-Aqel/Nizam-App/releases/latest)** and download `Node-Setup-x.y.z.exe` (under *Assets*).
+1. Open the **[latest release](https://github.com/Omar-Aqel/Node-App/releases/latest)** and download `Node-Setup-x.y.z.exe` (under *Assets*).
 2. Run it. Windows SmartScreen may warn because the installer isn't code-signed: choose **More info → Run anyway**.
 3. A **Node** shortcut is added to the Desktop and the Start menu.
 
