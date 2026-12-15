@@ -1,6 +1,6 @@
-<p align="center"><img src="icon.png" width="88" alt="Nizam logo: a white N on a solid graphite tile with an orange dot" /></p>
+<p align="center"><img src="icon.png" width="88" alt="Node logo: a white N on a solid graphite tile with an orange dot" /></p>
 
-<h1 align="center">Nizam</h1>
+<h1 align="center">Node</h1>
 
 <p align="center"><b>Tasks, money, habits, health and notes in one private app.</b><br/>
 English, Arabic and Hebrew · works offline · no account, no server · your data never leaves your computer</p>
@@ -10,7 +10,7 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
   <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.14.0</b>
 </p>
 
-<p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Nizam Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
+<p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Node Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
 
 <p align="center">Designed and developed by <b>Omar Aqel</b> · <a href="https://www.linkedin.com/in/omar-aqel-710328343/">LinkedIn</a> · <a href="https://github.com/Omar-Aqel">GitHub</a></p>
 
@@ -20,13 +20,13 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 ## Install
 
-1. Open the **[latest release](https://github.com/Omar-Aqel/Nizam-App/releases/latest)** and download `Nizam-Setup-x.y.z.exe` (under *Assets*).
+1. Open the **[latest release](https://github.com/Omar-Aqel/Nizam-App/releases/latest)** and download `Node-Setup-x.y.z.exe` (under *Assets*).
 2. Run it. Windows SmartScreen may warn because the installer isn't code-signed: choose **More info → Run anyway**.
-3. A **Nizam** shortcut is added to the Desktop and the Start menu.
+3. A **Node** shortcut is added to the Desktop and the Start menu.
 
 **Requirements:** Windows 10 or 11, 64-bit. The see-through window needs Windows 11 (22H2 or newer) with *Transparency effects* on.
 
-**Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
+**Updates are automatic.** You install once; Node downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
 ## New in 2.14
 
@@ -53,7 +53,7 @@ The whole app is available in **English**, **Arabic** and **Hebrew**. Arabic and
   </tr>
 </table>
 
-## What Nizam does
+## What Node does
 
 | | |
 |---|---|
@@ -79,7 +79,7 @@ Five themes, each a whole look with its own shapes and fonts (Classic, Sand, Ton
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/theme-depths.jpg" alt="Ocean Depths palette: navy hero, teal accents" /></td>
-    <td width="50%"><img src="docs/screenshots/theme-tonal-indigo.jpg" alt="Tonal theme in Nizam Indigo with the apricot accent" /></td>
+    <td width="50%"><img src="docs/screenshots/theme-tonal-indigo.jpg" alt="Tonal theme in Node Indigo with the apricot accent" /></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/theme-sand.jpg" alt="Sand theme: cream paper, deep green banner, lavender accent button, serif headings" /></td>
@@ -146,4 +146,4 @@ Full notes: [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
-Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and use; copying, modifying or redistributing it without permission is not allowed. See [LICENSE](LICENSE).
+Copyright © 2026 Omar Aqel. All rights reserved. Node is free to download and use; copying, modifying or redistributing it without permission is not allowed. See [LICENSE](LICENSE).

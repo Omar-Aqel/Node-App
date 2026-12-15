@@ -1,6 +1,10 @@
 # Changelog
 
-Release notes for Nizam. The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
+Release notes for Node (called Nizam before v2.15). The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
+
+### v2.15.0 — 2026-12-15
+
+- **New name: Node.** The app is called Node in every language; the Arabic name is gone. The logo is unchanged. Your data, backups, widgets and updates carry over. The installer is now `Node-Setup-x.y.z.exe` and the installed program is `NodeApp.exe`.
 
 ### v2.14.0 — 2026-12-14
 

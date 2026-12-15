@@ -1,10 +1,10 @@
-<p align="center"><img src="icon.png" width="72" alt="Nizam logo" /></p>
+<p align="center"><img src="icon.png" width="72" alt="Node logo" /></p>
 
-<h1 align="center">Nizam — all features · كل الميزات</h1>
+<h1 align="center">Node — all features · كل الميزات</h1>
 
 <p align="center">Version 2.14.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
 
-<p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
+<p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Node Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
 
 ---
 
@@ -138,8 +138,8 @@
 ### Appearance
 
 - **Five themes, each a whole look** (colours, shapes, buttons, Arabic + Latin fonts): Classic, Sand, Tonal, Soft (One UI) and Flat. Light and dark mode.
-- **Fine-tune:** six colour palettes (Forest & Gold, Sand, Nizam Indigo, Azure & Navy, Graphite, Ocean Depths) and **10 fonts** (default: Geist for English and numbers + Vazirmatn for Arabic; Heebo for Hebrew in every font), three text sizes, a *Reduce animations* switch.
-- **Ocean Depths** (2.13): deep navy, teal and seafoam. **Nizam Indigo** now pairs its indigo with a warm apricot accent instead of cyan.
+- **Fine-tune:** six colour palettes (Forest & Gold, Sand, Node Indigo, Azure & Navy, Graphite, Ocean Depths) and **10 fonts** (default: Geist for English and numbers + Vazirmatn for Arabic; Heebo for Hebrew in every font), three text sizes, a *Reduce animations* switch.
+- **Ocean Depths** (2.13): deep navy, teal and seafoam. **Node Indigo** now pairs its indigo with a warm apricot accent instead of cyan.
 - Serif headings in the Sand theme: EB Garamond, Noto Naskh Arabic for Arabic.
 - **Settings** in one large window with the sections listed on the side.
 
