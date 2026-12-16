@@ -118,6 +118,7 @@
 ### Focus timer
 
 - Focus / short break / long break, presets or any length up to 240 minutes, +5 minutes.
+- **A chime when time is up** (2.16) at the end of a session or a break; switch it off in the timer window.
 - Breaks start automatically, sessions counted per day; an in-app bubble and an always-on-top mini timer while the app is minimised (desktop).
 
 ### Assistant (Ctrl + K)
@@ -157,6 +158,7 @@
 - Windows installer with **automatic updates**.
 - **Desktop widgets:** notes, tasks, calendar, focus timer and habits as small windows that stay in sync with the app; pin any of them on top.
 - **Start with Windows** (opens minimised).
+- **Stays next to the clock** (2.16): closing the window keeps the app running in the tray, so reminders and the focus timer carry on. Quit from the tray icon, or turn this off in *Settings → Widgets*.
 - **Right-click menu** in the app: cut, copy, paste, paste as plain text, select all, undo / redo; open or copy links; copy images; search Google for the selected text.
 
 ### Your data

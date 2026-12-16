@@ -66,7 +66,7 @@ The whole app is available in **English**, **Arabic** and **Hebrew**. Arabic and
 | **Health** | Food diary, personal calorie budget, exercise, weight, water, and daily sleep, mood and energy |
 | **Jobs** | A drag-and-drop board for your applications, with interview reminders |
 | **Notebook** | Pages with a template gallery, tables, callouts, columns, images, files, drawing and sources; free boards; PDF export |
-| **Focus timer** | Any length, automatic breaks, a mini timer while minimised |
+| **Focus timer** | Any length, automatic breaks, a chime when time is up, a mini timer while minimised |
 | **Assistant** | `Ctrl + K`: type "add task call the bank tomorrow" and see what will be created first; it also searches your tasks, events, jobs and notes |
 | **Desktop** | Widgets on your desktop, start with Windows, automatic updates |
 

@@ -2,6 +2,12 @@
 
 Release notes for Node (called Nizam before v2.15). The latest installer is on the [releases page](https://github.com/Omar-Aqel/Node-App/releases/latest).
 
+### v2.16.0 — 2026-12-16
+
+- **Timer sound:** a chime plays when a focus session or a break ends. The switch is in the focus timer window.
+- **Stays in the tray (desktop):** closing the window now keeps the app running next to the clock, so reminders and the timer keep working. Right-click the icon and choose *Quit* to close it, or turn this off in *Settings → Widgets*.
+- **Error screen:** if something breaks, you get a screen with *Reload* and *Download my data* instead of a blank window.
+
 ### v2.15.0 — 2026-12-15
 
 - **New name: Node.** This repository is now `Node-App`; the old address redirects, so existing installs keep updating. The app is called Node in every language; the Arabic name is gone. The logo is unchanged. Your data, backups, widgets and updates carry over. The installer is now `Node-Setup-x.y.z.exe` and the installed program is `NodeApp.exe`.
