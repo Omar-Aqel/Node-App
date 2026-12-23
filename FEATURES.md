@@ -38,6 +38,7 @@
 - Add, edit and delete with **undo**; priority, category, due date and description.
 - **Repeat** (2.14) daily, weekly or monthly: ticking a task off adds the next one.
 - **Postpone** (2.14) to tomorrow or in a week, with Undo.
+- A ticked task slides to its new place (2.17); the Undo message waits while the pointer is on it.
 - Filters and search; tasks are **grouped by day** with a done / total count; older days fold away.
 - "All done" state when the list is empty.
 
@@ -131,7 +132,7 @@
 
 - **Collapsible sidebar:** shrink it to icons (Ctrl + \ or the panel button) so the open page gets the room; labels appear beside the icons on hover.
 - **Your own menu:** reorder pages, move them between the Daily and Life groups, hide pages you don't use.
-- Phones: a bottom tab bar (your first four pages + More), a floating create button and dialogs as bottom sheets.
+- Phones: a bottom tab bar (your first four pages + More), a floating create button and dialogs as bottom sheets you can pull down to close (2.17).
 - First run: a short welcome that explains the app, asks your name and city, then lets you start fresh, import a backup, restore an automatic backup or try sample data.
 
 <img src="docs/screenshots/welcome.jpg" width="640" alt="Welcome screen on first run" />

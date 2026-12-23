@@ -7,7 +7,7 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 <p align="center">
   <a href="https://github.com/Omar-Aqel/Node-App/releases/latest"><b>Download the latest version for Windows</b></a><br/>
-  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.14.0</b>
+  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · version <b>2.17.0</b>
 </p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Node Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
@@ -28,19 +28,17 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 **Updates are automatic.** You install once; Node downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
-## New in 2.14
+## New in 2.17
 
-**Tasks that repeat.** Set a task to repeat daily, weekly or monthly: ticking it off adds the next one, and unticking takes it back. Any open task can also be pushed to *tomorrow* or *in a week* with one button.
+**Motion you can follow.** Dialogs close with an animation instead of vanishing, a ticked task slides to its new place, the selected tab and the sidebar's marker slide over, and the calendar moves in the direction of the month you pick. *Reduce animations* turns it all off.
 
-**Bills on the calendar.** Bills and subscriptions now appear on their due days, and the current one can be marked paid from there, which logs the expense.
+**Better on phones.** Pull a dialog down to close it, and task and expense titles have more room.
 
-**A limit per category.** Give any expense category its own monthly limit and watch its bar turn amber as you get close and red when you pass it.
+**Clearer cards.** Water is a row of glasses that fill up, the calendar uses its full height, and large amounts are never cut off.
 
-**Search finds more.** `Ctrl + K` now also finds your tasks, events and job applications, and opens the one you pick.
+**Many fixes.** The focus timer bubble can be dragged again, English text in the Arabic and Hebrew app is no longer cut at its beginning, a damaged backup file can't break a page, and importing a backup restores the focus timer too.
 
-**Notebook with room to grow.** Pages moved to a larger store on your device, so a long notebook no longer competes with the rest of your data. Existing pages move over by themselves.
-
-**Effects fixed.** *Bold* now looks different from *Medium*, the preview moves and shows the see-through window, and the Sand theme lets the background art show through.
+**Also new since 2.14:** the app is now called **Node** (2.15); a chime when the focus timer ends, and closing the window keeps the app next to the clock so reminders still arrive (2.16).
 
 ## Three languages
 
@@ -124,6 +122,9 @@ All screenshots use made-up example data.
 
 | Version | Date | Highlights |
 |---|---|---|
+| **2.17.0** | 2026-12-23 | Smoother motion, dialogs you can pull down on phones, clearer water and calendar cards, many fixes |
+| **2.16.0** | 2026-12-16 | Focus timer chime, keeps running next to the clock, an error screen with your data one click away |
+| **2.15.0** | 2026-12-15 | New name: Node |
 | **2.14.0** | 2026-12-14 | Repeating and postponed tasks, bills on the calendar, a limit per expense category, wider `Ctrl + K` search, more room for the notebook, fixed effects |
 | **2.13.0** | 2026-12-10 | Hebrew (three languages) with a globe language menu, a gallery of 17 notebook templates, pause or archive habits, the Ocean Depths palette |
 | **2.12.0** | 2026-12-07 | Notebook freedom: text colours, sizes and alignment, tables, callouts, toggles and columns, and a free board page with sticky notes, images, pen and arrows |

@@ -2,6 +2,30 @@
 
 Release notes for Node (called Nizam before v2.15). The latest installer is on the [releases page](https://github.com/Omar-Aqel/Node-App/releases/latest).
 
+### v2.17.0 — 2026-12-23
+
+**Motion**
+
+- Dialogs close with an animation instead of vanishing. On phones they slide up and down like a sheet and can be pulled down to close.
+- Ticking a task slides it to its new place and the rest of the list closes the gap. The selected tab and the sidebar's active bar slide over, the calendar moves in the direction of the month you chose, and date and time pickers open from their button.
+- Undo messages wait while the pointer is on them.
+- Everything respects *Reduce animations*.
+
+**Look**
+
+- The water card fills its space with glasses that fill up, the calendar uses its full height and shows up to three titles a day, and drop-down lists have one arrow style.
+- On phones, tasks and expenses give the title more room (tap it to edit).
+
+**Fixes**
+
+- The update banner was off-centre and the floating timer could not be dragged.
+- Browsers that refuse direct notifications (Chrome on Android) could crash the app when a reminder was due.
+- Importing a backup now restores the focus timer's totals and lengths, and a damaged backup file can no longer crash a page.
+- Weekly bills older than about eleven years lost their next due date.
+- English text in the Arabic and Hebrew app was cut at its beginning instead of its end.
+- Long words and links no longer widen the calendar page or run under buttons; large amounts and percentages fit their cards.
+- Hebrew weekday names in the calendar; no empty labels on events without a category; Escape closes one dialog at a time.
+
 ### v2.16.0 — 2026-12-16
 
 - **Timer sound:** a chime plays when a focus session or a break ends. The switch is in the focus timer window.
